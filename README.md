@@ -1,13 +1,4 @@
 
-```
-Name: Dimas yoga
-Region: Indonesia
-City: Bandar Lampung
-favorite: Coding
-Owner website https://app.shinraapi.cloud/
-```
-
-
 <!--START_LANGUAGE_STATS-->
 ```text
 JavaScript        █████████████████████████  90.17 %
